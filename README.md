@@ -1,8 +1,10 @@
-# আসসালামু আলাইকুম, আমি মোজাম্মেল হক (Sunnah GFX)
+# Sunnah GFX
 
-Graphic designer at **SunnahGraphy** — I design logos, banners, posters and social media graphics for madrasas and businesses.
+**Graphic Designer at SunnahGraphy**
 
-I also write poetry as **হিমু (Himulipi)**.
+I design logos, banners, posters and social media graphics for madrasas and businesses.
+
+I also write poetry as Himu (Himulipi).
 
 ## Links
 
